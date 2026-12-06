@@ -1,4 +1,4 @@
-# Hi there, I'm Bui Huu Danh 👋
+# Hi there, I'm Denis (Bui Huu Danh) 👋
 
 [![CS50x Certified](https://img.shields.io/badge/Verified-CS50x-blue?style=for-the-badge&logo=harvard&logoColor=white)](https://certificates.cs50.io/90a05d5f-ef60-4472-993f-f1db13b4dce4)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
