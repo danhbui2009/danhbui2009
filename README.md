@@ -1,70 +1,50 @@
-# Hi, I'm Denis (Bui Huu Danh) 👋
+# Hi, I'm Denis (Bui Huu Danh)
 
-**AI Evaluation | Business Data Analytics | Workflow Automation**
+**AI Evaluation · Business Data Analytics · Workflow Automation**
 
-I combine 8+ years of business and sales management experience
-with hands-on Python, data analytics and AI evaluation projects.
+I combine 8+ years in sales and business operations with hands-on Python, analytics and AI evaluation projects. I focus on verifying business insights against source evidence, reproducible calculations and structured human review.
 
-My focus is making AI-generated business insights reliable
-through source verification, reproducible calculations,
-structured feedback and human review.
+## Selected public projects
 
-## 🎯 What I Work On
+### [Self-Correcting Attendance Analyst](https://github.com/danhbui2009/self-correcting-attendance-analyst)
 
-- AI evaluation and evidence-based feedback
-- Sales, CRM and business performance analytics
-- Python and SQL data validation
-- Business workflow automation
-- AI agent verification and human-in-the-loop workflows
+A bounded analytics prototype with deterministic metrics, read-only SQL, evidence checks, clarification and abstention.
 
-## 🛠 Technical Skills
+**Stack:** Python, LangGraph, SQLite, Streamlit, pytest
 
-**Programming:** Python, SQL, JavaScript, HTML/CSS
+### [ASM Sales Tracker](https://github.com/danhbui2009/my-final-project)
 
-**Data & BI:** pandas, Excel, Google Sheets, Looker Studio
+A legacy Flask/SQLite sales operations demo for tracking targets and performance across management levels. Review the repository's setup and limitations before use.
 
-**AI & Evaluation:** LLM evaluation, structured rubrics,
-error classification, source verification, agent QA
+**Stack:** Flask, SQLite, Bootstrap
 
-**Automation:** Google Apps Script, Python, AppSheet
+## Business and evaluation work
 
-**Development:** Git, GitHub, Flask, pytest
+- Sales and CRM analysis, KPI definitions and reporting-period checks
+- AI output review: source verification, error classification and actionable feedback
+- Python/SQL data validation and spreadsheet workflow automation
+- Business operations and human-in-the-loop quality checks
 
-## 🚀 Selected Projects
+Additional sales validation and automation case studies are private; summaries are available on request.
 
-### Self-Correcting Attendance Analyst
-An evidence-grounded analytics prototype that validates
-attendance metrics using deterministic calculations
-and structured checks.
-
-### Sales AI Evaluation Lab
-A synthetic-data project for checking AI-generated sales
-analysis against business rules, reporting periods
-and source records.
-
-### AI Agent Verification & Operations QA
-A workflow for validating AI outputs, documenting
-exceptions and routing uncertain results to human review.
-
-### SME Business Copilot
-A business-focused AI prototype combining retrieval,
-KPI calculations and operational workflow rules.
-
-## 💼 Business Background
+## Background
 
 - 8+ years in business and sales operations
-- Led a 70+ person sales organization
-- National Top 6 of 76 units as an Area Sales Manager
-- Automated weekly reporting with Python,
-  reducing manual reporting time by approximately 80%
+- Led a 70+ person sales organization; national top 6 of 76 units as an Area Sales Manager
+- Automated weekly reporting with Python, reducing manual reporting time by approximately 80%
 
-## 🎓 Certifications
+## Skills
+
+**Data:** Python, SQL, Excel, Google Sheets, pandas, Looker Studio  
+**Automation:** Apps Script, AppSheet, n8n  
+**Development:** Git, Flask, pytest
+
+## Certifications
 
 - CS50x — Introduction to Computer Science
 - CS50P — Introduction to Programming with Python
 - CS50 AI — Introduction to Artificial Intelligence with Python
 
-## 📫 Connect
+## Connect
 
-- [LinkedIn](https://www.linkedin.com/in/bui-danh-95336b129/)
-- Location: Vietnam
+[LinkedIn](https://www.linkedin.com/in/bui-danh-95336b129/) · Quy Nhon, Vietnam
