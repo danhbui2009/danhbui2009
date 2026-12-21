@@ -1,31 +1,70 @@
-# Hi there, I'm Denis (Bui Huu Danh) 👋
+# Hi, I'm Denis (Bui Huu Danh) 👋
 
-[![CS50x Certified](https://img.shields.io/badge/Verified-CS50x-blue?style=for-the-badge&logo=harvard&logoColor=white)](https://certificates.cs50.io/90a05d5f-ef60-4472-993f-f1db13b4dce4)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
+**AI Evaluation | Business Data Analytics | Workflow Automation**
 
-### 👨‍💼 Business Professional | 🚀 CS50x Graduate | 💻 Tech Enthusiast
+I combine 8+ years of business and sales management experience
+with hands-on Python, data analytics and AI evaluation projects.
 
-Results-oriented Sales Management professional pivoting to Software Engineering. Certified in Harvard’s CS50x and CS50P, I possess a strong command of computer science fundamentals and Python-based automation. I am dedicated to bridging the gap between high-level business strategy and technical execution through data-driven software solutions.
+My focus is making AI-generated business insights reliable
+through source verification, reproducible calculations,
+structured feedback and human review.
 
----
+## 🎯 What I Work On
 
-### 🛠️ Technical Skills
-- **Languages:** Python, SQL (SQLite3), C, HTML/CSS, JavaScript.
-- **Frameworks:** Flask, Bootstrap 5.
-- **Expertise:** Data Analysis, Sales Strategy, Team Leadership, KPI Optimization.
+- AI evaluation and evidence-based feedback
+- Sales, CRM and business performance analytics
+- Python and SQL data validation
+- Business workflow automation
+- AI agent verification and human-in-the-loop workflows
 
----
+## 🛠 Technical Skills
 
-### 📊 GitHub Stats
-![Danh's GitHub stats](https://github-readme-stats.vercel.app/api?username=danhbui2009&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=danhbui2009&layout=compact&theme=radical)
+**Programming:** Python, SQL, JavaScript, HTML/CSS
 
----
+**Data & BI:** pandas, Excel, Google Sheets, Looker Studio
 
-### 📫 Connect with me:
-- **Location:** Binh Dinh, Vietnam 🇻🇳
-- **Goal:** Leveraging 10+ years of management experience with modern technical skills to drive growth in FMCG or Fintech sectors.
+**AI & Evaluation:** LLM evaluation, structured rubrics,
+error classification, source verification, agent QA
 
----
-*"The important thing is not where you are relative to your peers, but where you are relative to yourself when you began."*
+**Automation:** Google Apps Script, Python, AppSheet
+
+**Development:** Git, GitHub, Flask, pytest
+
+## 🚀 Selected Projects
+
+### Self-Correcting Attendance Analyst
+An evidence-grounded analytics prototype that validates
+attendance metrics using deterministic calculations
+and structured checks.
+
+### Sales AI Evaluation Lab
+A synthetic-data project for checking AI-generated sales
+analysis against business rules, reporting periods
+and source records.
+
+### AI Agent Verification & Operations QA
+A workflow for validating AI outputs, documenting
+exceptions and routing uncertain results to human review.
+
+### SME Business Copilot
+A business-focused AI prototype combining retrieval,
+KPI calculations and operational workflow rules.
+
+## 💼 Business Background
+
+- 8+ years in business and sales operations
+- Led a 70+ person sales organization
+- National Top 6 of 76 units as an Area Sales Manager
+- Automated weekly reporting with Python,
+  reducing manual reporting time by approximately 80%
+
+## 🎓 Certifications
+
+- CS50x — Introduction to Computer Science
+- CS50P — Introduction to Programming with Python
+- CS50 AI — Introduction to Artificial Intelligence with Python
+
+## 📫 Connect
+
+- [LinkedIn](https://www.linkedin.com/in/bui-danh-95336b129/)
+- Location: Vietnam
