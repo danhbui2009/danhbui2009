@@ -6,17 +6,29 @@ I combine 8+ years in sales and business operations with hands-on Python, analyt
 
 ## Selected public projects
 
-### [Self-Correcting Attendance Analyst](https://github.com/danhbui2009/self-correcting-attendance-analyst)
+### [SME Business Copilot](https://github.com/danhbui2009/sme-business-copilot)
 
-A bounded analytics prototype with deterministic metrics, read-only SQL, evidence checks, clarification and abstention.
+Local-first RAG, business intelligence and configurable workflow rules for SME scenarios. Synthetic examples cover sales, insurance and hospitality.
 
-**Stack:** Python, LangGraph, SQLite, Streamlit, pytest
+### [AI Harness Engineering](https://github.com/danhbui2009/ai-harness-engineering)
 
-### [ASM Sales Tracker](https://github.com/danhbui2009/my-final-project)
+Offline agent orchestration with scope and authorization checks, bounded repair and local audit records.
 
-A legacy Flask/SQLite sales operations demo for tracking targets and performance across management levels. Review the repository's setup and limitations before use.
+### [Sales AI Evaluation Lab](https://github.com/danhbui2009/sales-ai-evaluation-lab)
 
-**Stack:** Flask, SQLite, Bootstrap
+Deterministic validation of synthetic commission and revenue outputs, with evidence checks, human review and JSON/CSV export.
+
+### [SME Sales Workflow Automation](https://github.com/danhbui2009/sme-sales-workflow-automation)
+
+Apps Script and Sheets CRM workflows for leads, opportunities, follow-ups and pipeline reporting. Acceptance tests use mocked Google services.
+
+### [Attendance QA](https://github.com/danhbui2009/ai-agent-verification-qa)
+
+Attendance-specific verification using read-only queries, evidence checks and bounded clarification or abstention.
+
+### [E-commerce Retention Analytics](https://github.com/danhbui2009/ecommerce-retention-analytics)
+
+Python and Streamlit analysis of synthetic orders, cohorts and repeat purchases, with data-quality and governance checks.
 
 ## Business and evaluation work
 
@@ -24,8 +36,6 @@ A legacy Flask/SQLite sales operations demo for tracking targets and performance
 - AI output review: source verification, error classification and actionable feedback
 - Python/SQL data validation and spreadsheet workflow automation
 - Business operations and human-in-the-loop quality checks
-
-Additional sales validation and automation case studies are private; summaries are available on request.
 
 ## Background
 
